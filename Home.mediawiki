@@ -1,3 +1,17 @@
+{| align="right"
+| __FORCETOC__
+|}
+
+== Scope ==
+
+=== Purpose ===
+
+=== Applicbility ===
+
+== References ==
+
+== Requirements ==
+
 * Start each line
 * with an [[Wikipedia:asterisk|asterisk]] (*).
 ** More asterisks give deeper
